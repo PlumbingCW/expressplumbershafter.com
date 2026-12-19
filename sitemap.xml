@@ -1,51 +1,51 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://expressplumbershafter.com/about/</loc><lastmod>2026-10-15</lastmod></url>
   <url><loc>https://expressplumbershafter.com/areas/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbershafter.com/blog/can-hydro-jetting-damage-pipes-shafter-ca/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbershafter.com/blog/causes-of-clogged-drains-shafter-ca/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbershafter.com/blog/clogged-sewer-line-repair-cost-shafter-ca/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbershafter.com/blog/high-water-bill-meter-running-shafter-ca/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbershafter.com/blog/how-to-clean-a-tankless-water-heater-shafter-ca/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbershafter.com/blog/how-to-snake-a-toilet-clog-shafter-ca/</loc><lastmod>2026-10-15</lastmod></url>
+  <url><loc>https://expressplumbershafter.com/blog/can-hydro-jetting-damage-pipes-shafter-ca/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbershafter.com/assets/images/editorial/camera-x3-01ee4165ba.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumbershafter.com/blog/causes-of-clogged-drains-shafter-ca/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbershafter.com/assets/images/editorial/drain-x1-d99b9b5fa2.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumbershafter.com/blog/clogged-sewer-line-repair-cost-shafter-ca/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbershafter.com/assets/images/editorial/camera-x3-01ee4165ba.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumbershafter.com/blog/high-water-bill-meter-running-shafter-ca/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbershafter.com/assets/images/editorial/meter-x1-e864f4cf36.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumbershafter.com/blog/how-to-clean-a-tankless-water-heater-shafter-ca/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbershafter.com/assets/images/editorial/tank-x1-fa39671652.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumbershafter.com/blog/how-to-snake-a-toilet-clog-shafter-ca/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbershafter.com/assets/images/editorial/toilet-1-00ecb4ba67.webp</image:loc></image:image></url>
   <url><loc>https://expressplumbershafter.com/blog/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbershafter.com/blog/installing-a-garbage-disposal-shafter-ca/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbershafter.com/blog/leak-detection-under-slab-shafter-ca/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbershafter.com/blog/low-water-pressure-causes-shafter-ca/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbershafter.com/blog/repair-or-replace-water-heater-shafter-ca/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbershafter.com/blog/sewer-hydro-jetting-cost-shafter-ca/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbershafter.com/blog/sewer-line-leak-detection-shafter-ca/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbershafter.com/blog/under-sink-water-filtration-install-shafter-ca/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbershafter.com/blog/water-heater-replacement-options-shafter-ca/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbershafter.com/burst-pipe-repair/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbershafter.com/commercial-plumbing/</loc><lastmod>2026-10-15</lastmod></url>
+  <url><loc>https://expressplumbershafter.com/blog/installing-a-garbage-disposal-shafter-ca/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbershafter.com/assets/images/editorial/disposal-x1-4387cbabb0.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumbershafter.com/blog/leak-detection-under-slab-shafter-ca/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbershafter.com/assets/images/editorial/slab-2-882d010869.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumbershafter.com/blog/low-water-pressure-causes-shafter-ca/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbershafter.com/assets/images/editorial/hose-3-1f99739b96.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumbershafter.com/blog/repair-or-replace-water-heater-shafter-ca/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbershafter.com/assets/images/editorial/heater-2-eea5ffc4d8.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumbershafter.com/blog/sewer-hydro-jetting-cost-shafter-ca/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbershafter.com/assets/images/editorial/sewer-2-796c2b3036.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumbershafter.com/blog/sewer-line-leak-detection-shafter-ca/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbershafter.com/assets/images/editorial/camera-x3-01ee4165ba.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumbershafter.com/blog/under-sink-water-filtration-install-shafter-ca/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbershafter.com/assets/images/editorial/filter-3-9f111c2d0f.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumbershafter.com/blog/water-heater-replacement-options-shafter-ca/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbershafter.com/assets/images/editorial/heater-heat-pump-1-d215631bbf.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumbershafter.com/burst-pipe-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbershafter.com/assets/images/editorial/valve-x4-a6ef762632.webp</image:loc></image:image><image:image><image:loc>https://expressplumbershafter.com/assets/images/editorial/burst-2-d5fbc269a1.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumbershafter.com/commercial-plumbing/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbershafter.com/assets/images/editorial/backflow-1-d183eb8d0b.webp</image:loc></image:image><image:image><image:loc>https://expressplumbershafter.com/assets/images/editorial/commercial-3-dc9acd69c6.webp</image:loc></image:image></url>
   <url><loc>https://expressplumbershafter.com/contact/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbershafter.com/drain-cleaning/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbershafter.com/emergency-plumber-mcfarland-ca/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbershafter.com/emergency-plumber-wasco-ca/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbershafter.com/faucet-repair/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbershafter.com/garbage-disposal/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbershafter.com/hydro-jetting/</loc><lastmod>2026-10-15</lastmod></url>
+  <url><loc>https://expressplumbershafter.com/drain-cleaning/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbershafter.com/assets/images/editorial/drain-x1-d99b9b5fa2.webp</image:loc></image:image><image:image><image:loc>https://expressplumbershafter.com/assets/images/editorial/hydro-1-3d32103b92.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumbershafter.com/emergency-plumber-mcfarland-ca/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbershafter.com/assets/images/editorial/drain-cable-x1-542ba57410.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumbershafter.com/emergency-plumber-wasco-ca/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbershafter.com/assets/images/editorial/drain-x1-d99b9b5fa2.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumbershafter.com/faucet-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbershafter.com/assets/images/editorial/faucet-3-514d44a26b.webp</image:loc></image:image><image:image><image:loc>https://expressplumbershafter.com/assets/images/editorial/hose-1-6ce194e94e.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumbershafter.com/garbage-disposal/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbershafter.com/assets/images/editorial/disposal-3-2ff47781ea.webp</image:loc></image:image><image:image><image:loc>https://expressplumbershafter.com/assets/images/editorial/disposal-x1-4387cbabb0.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumbershafter.com/hydro-jetting/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbershafter.com/assets/images/editorial/sewer-2-796c2b3036.webp</image:loc></image:image><image:image><image:loc>https://expressplumbershafter.com/assets/images/editorial/hydro-1-3d32103b92.webp</image:loc></image:image></url>
   <url><loc>https://expressplumbershafter.com/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbershafter.com/leak-detection/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbershafter.com/plumber-downtown-shafter-ca/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbershafter.com/plumber-gossamer-grove-shafter-ca/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbershafter.com/plumber-marcona-preserve-shafter-ca/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbershafter.com/plumber-orchard-park-shafter-ca/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbershafter.com/plumbing-installation/</loc><lastmod>2026-10-15</lastmod></url>
+  <url><loc>https://expressplumbershafter.com/leak-detection/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbershafter.com/assets/images/editorial/meter-x1-e864f4cf36.webp</image:loc></image:image><image:image><image:loc>https://expressplumbershafter.com/assets/images/editorial/leak-2-78af97d4ad.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumbershafter.com/plumber-downtown-shafter-ca/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbershafter.com/assets/images/editorial/drain-x2-26c5b44f3e.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumbershafter.com/plumber-gossamer-grove-shafter-ca/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbershafter.com/assets/images/editorial/heater-4-97d28ed90e.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumbershafter.com/plumber-marcona-preserve-shafter-ca/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbershafter.com/assets/images/editorial/valve-x4-a6ef762632.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumbershafter.com/plumber-orchard-park-shafter-ca/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbershafter.com/assets/images/editorial/valve-x1-ad0f5835a3.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumbershafter.com/plumbing-installation/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbershafter.com/assets/images/editorial/repair-3-a593493c88.webp</image:loc></image:image><image:image><image:loc>https://expressplumbershafter.com/assets/images/editorial/basement-rough-in-x1-e12ab01fb9.webp</image:loc></image:image></url>
   <url><loc>https://expressplumbershafter.com/privacy/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbershafter.com/repiping/</loc><lastmod>2026-10-15</lastmod></url>
+  <url><loc>https://expressplumbershafter.com/repiping/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbershafter.com/assets/images/editorial/repair-1-d238073cfc.webp</image:loc></image:image><image:image><image:loc>https://expressplumbershafter.com/assets/images/editorial/repipe-1-8f976646e9.webp</image:loc></image:image></url>
   <url><loc>https://expressplumbershafter.com/services/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbershafter.com/sewer-inspection/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbershafter.com/sewer-line-cleaning/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbershafter.com/sewer-line-repair/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbershafter.com/slab-leak-repair/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbershafter.com/tankless-water-heater/</loc><lastmod>2026-10-15</lastmod></url>
+  <url><loc>https://expressplumbershafter.com/sewer-inspection/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbershafter.com/assets/images/editorial/camera-x2-ce11e2482f.webp</image:loc></image:image><image:image><image:loc>https://expressplumbershafter.com/assets/images/editorial/camera-x3-01ee4165ba.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumbershafter.com/sewer-line-cleaning/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbershafter.com/assets/images/editorial/drain-cable-x1-542ba57410.webp</image:loc></image:image><image:image><image:loc>https://expressplumbershafter.com/assets/images/editorial/camera-x3-01ee4165ba.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumbershafter.com/sewer-line-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbershafter.com/assets/images/editorial/sewer-roots-b1-089a0402e3.webp</image:loc></image:image><image:image><image:loc>https://expressplumbershafter.com/assets/images/editorial/sewer-excavation-x1-3b1d87ba66.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumbershafter.com/slab-leak-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbershafter.com/assets/images/editorial/slab-2-882d010869.webp</image:loc></image:image><image:image><image:loc>https://expressplumbershafter.com/assets/images/editorial/slab-x1-241923bd20.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumbershafter.com/tankless-water-heater/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbershafter.com/assets/images/editorial/tank-x1-fa39671652.webp</image:loc></image:image><image:image><image:loc>https://expressplumbershafter.com/assets/images/editorial/tankless-metal-vent-b9-734308b1ad.webp</image:loc></image:image></url>
   <url><loc>https://expressplumbershafter.com/terms/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbershafter.com/toilet-repair/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbershafter.com/water-heater-installation/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbershafter.com/water-heater-repair/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbershafter.com/water-heater-replacement/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbershafter.com/water-line-repair/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbershafter.com/water-softener-filtration/</loc><lastmod>2026-10-15</lastmod></url>
+  <url><loc>https://expressplumbershafter.com/toilet-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbershafter.com/assets/images/editorial/toilet-x1-97e3360761.webp</image:loc></image:image><image:image><image:loc>https://expressplumbershafter.com/assets/images/editorial/toilet-3-1918d1b23d.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumbershafter.com/water-heater-installation/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbershafter.com/assets/images/editorial/heater-1-b2c38430e7.webp</image:loc></image:image><image:image><image:loc>https://expressplumbershafter.com/assets/images/editorial/heater-strap-stud-x1-28f05132f4.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumbershafter.com/water-heater-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbershafter.com/assets/images/editorial/heater-gas-valve-b1-83eacbcae1.webp</image:loc></image:image><image:image><image:loc>https://expressplumbershafter.com/assets/images/editorial/sediment-x1-ccaa116597.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumbershafter.com/water-heater-replacement/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbershafter.com/assets/images/editorial/heater-heat-pump-1-d215631bbf.webp</image:loc></image:image><image:image><image:loc>https://expressplumbershafter.com/assets/images/editorial/heater-1-b2c38430e7.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumbershafter.com/water-line-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbershafter.com/assets/images/editorial/meter-x1-e864f4cf36.webp</image:loc></image:image><image:image><image:loc>https://expressplumbershafter.com/assets/images/editorial/waterline-2-93d385aeaa.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumbershafter.com/water-softener-filtration/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbershafter.com/assets/images/editorial/filter-1-d20f85264b.webp</image:loc></image:image><image:image><image:loc>https://expressplumbershafter.com/assets/images/editorial/softener-2-5fc72fc7c2.webp</image:loc></image:image></url>
 </urlset>
